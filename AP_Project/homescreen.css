@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: arial, helvetica, sans-serif;
+    display: flex;
+    height: 100vh;
+    border: blue 2px solid;
+}
+
+
+.left {
+    flex: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: red 2px solid;
+    background-color: black;
+}
+
+
+#myCanvas {
+    border: 1px solid #333;
+    background-color: #fff3c2;
+
+}
+
+.title {
+    font-size: 10px;
+    color: #ffc099;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: center;
+}
+
+.right {
+    flex: 1;
+    padding: 30px;
+    border: orange 2px solid;
+}
+
+p {
+    line-height: 1.6;
+    white-space: pre-line;
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furry Friends Haven</title>
+    <link rel="stylesheet" href="selection-page.css">
+</head>
+<body>
+    <canvas id="dogCanvas"></canvas>
+
+    <div id="ui-overlay" class="game-container">
+        <button class="back-btn" id="nav-back">← BACK</button>
+
+        <div class="name-box">
+            <div class="circle"></div>
+            <input type="text" placeholder="NAME YOUR PET!" id="petName">
+        </div>
+
+        <button class="continue-btn">CONTINUE 🐾</button>
+    </div>
+
+    <audio id="menuMusic" loop>
+        <source src="FFH Menu.wav" type="audio/wav">
+    </audio>
+
+    <script src="selection_page.js"></script>
+</body>
+</html>
